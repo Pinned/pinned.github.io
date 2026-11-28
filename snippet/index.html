@@ -735,14 +735,14 @@ thead {
 drawable.setBounds(0, 0, drawable.getMinimumWidth(), drawable.getMinimumHeight());  
 myTextview.setCompoundDrawables(drawable,null,null,null);
 </code></pre>
+<h1><span class="prefix"></span><span class="content">Android string.xml中的占位符</span><span class="suffix"></span></h1><pre><code class="xml">&lt;!-- .2f表示的是保留三位小数的浮点数  --&gt;
+&lt;string name=&quot;book&quot;&gt;书名 (字符串)%1$s,作者(字符串)%2$s,编号(整数)%3$d,价格(浮点型)：%4$.2f&lt;/string&gt;
+</code></pre>
 <h1><span class="prefix"></span><span class="content">SD Card的大小和容量</span><span class="suffix"></span></h1><pre><code class="java">StatFs stat = new StatFs(Environment.getExternalStorageDirectory().getPath());
 long sdAvailSize = (long)stat.getAvailableBlocks()
                * (long)stat.getBlockSize();
 long sdTotalSize =  (long)stat.getBlockCount()
                 * (long)stat.getBlockSize()
-</code></pre>
-<h1><span class="prefix"></span><span class="content">Android string.xml中的占位符</span><span class="suffix"></span></h1><pre><code class="xml">&lt;!-- .2f表示的是保留三位小数的浮点数  --&gt;
-&lt;string name=&quot;book&quot;&gt;书名 (字符串)%1$s,作者(字符串)%2$s,编号(整数)%3$d,价格(浮点型)：%4$.2f&lt;/string&gt;
 </code></pre>
 <h1><span class="prefix"></span><span class="content">在`values`中定义id</span><span class="suffix"></span></h1><p>在<code class="inline-code">values</code>文件夹中创建<code class="inline-code">ids.xml</code>文件， 文件目录为：<code class="inline-code">values/ids.xml</code></p>
 <p>我们有时候，会在代码中定义一个组件，如<code class="inline-code">TextView</code>,但是我们想给他设置一个Id，又不知道该设置一个<br>什么值比较好，就可以用上术方法来定义一个<code class="inline-code">id</code>, 具体代码如下:</p>

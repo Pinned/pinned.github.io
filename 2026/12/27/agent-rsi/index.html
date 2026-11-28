@@ -815,7 +815,7 @@ thead {
     consolidate(patch, metadata=trace.tags)     # 7. 整合
 </code></pre>
 <p>注意第 6 步的 <code class="inline-code">verify</code>：它是一道准入门槛，补丁过不了就回炉，绝不能直接进生产。个人理解，这也是整个闭环里最不能省的一步。值得注意的是， Evaluate 与 Verify 不是一回事， <strong>Evaluate（评估）</strong>面对的是已经发生的历史事实，回答“刚刚那次执行哪里出了偏差”；<strong>Verify（验证）</strong>面对的是尚未生效的候选方案，回答“如果采纳这个修改，是否真有效且不破坏原系统”。前者是事后诊断，后者是准入把关，别混着用。</p>
-<p><img src="/Users/mini/Downloads/imgs/04-comparison-evaluate-vs-verify.png" alt="04-comparison-evaluate-vs-verify" referrerpolicy="no-referrer"></p>
+<p><img src="https://raw.githubusercontent.com/Pinned/pinned.github.io/refs/heads/awesome-picture/95cd177d0ba36b4365251ac729fa9c06.png" alt="95cd177d0ba36b4365251ac729fa9c06" referrerpolicy="no-referrer"></p>
 <h2 id="三、前沿实战：2026 年 9 月三套方案怎么落地"><span class="prefix"></span><span class="content">三、前沿实战：2026 年 9 月三套方案怎么落地</span><span class="suffix"></span></h2><p>2026 年 9 月，arXiv 上集中冒出三项很有代表性的系统，各自从不同切入点给出了落地解法。我挑重点讲讲。</p>
 <h3 id="Dream-RSI：让 Agent 在历史决策树上“做梦”"><span class="prefix"></span><span class="content">Dream-RSI：让 Agent 在历史决策树上“做梦”</span><span class="suffix"></span></h3><p>Dream-RSI（arXiv:2609.14858）发现了一个很有意思的规律：Agent 此前跑过的每一次尝试、分支探索和报错反馈，本质上已经在磁盘上攒成了一棵庞大的历史决策树。</p>
 <p>传统做法每测一个新策略，都要真实烧算力和 API 调用。Dream-RSI 干脆搞了个“回放模拟器”，论文里叫<strong>做梦（Dreaming）</strong>。整条链路是这样的：</p>
