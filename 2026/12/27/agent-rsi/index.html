@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport" />
+    <link rel="alternate icon" type="image/png" href="/img/favicon.png">
+    
+        <title>Agent RSI </title>
+        
+<link rel="stylesheet" href="/css/toc.css">
+
+    
+    <style type="text/css" id="reset">@charset "utf-8";
+
+*,
+*::before,
+*::after
+{
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote,
+dl,
+dd
+{
+    margin: 0;
+}
+
+ul,
+ol
+{
+    list-style: none;
+}
+
+ul
+{
+    padding-inline-start: 0;
+}
+
+html,
+body
+{
+    scroll-behavior: smooth;
+}
+
+a:not([class])
+{
+    text-decoration-skip-ink: auto;
+}
+
+img,
+picture
+{
+    width: auto;
+    max-width: 100%;
+    display: block;
+}
+
+input,
+button,
+textarea,
+select
+{
+    font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce)
+{
+    html:focus-within
+    {
+        scroll-behavior: auto;
+    }
+}</style>
+    <style type="text/css" id="style">@charset "utf-8";
+
+p {
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    text-align: justify;
+}
+
+body {
+    font-family: "PingFang SC", BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serifhtml, body;
+    font-size: 16px;
+    line-height: 1.75;
+    letter-spacing: 0.6px;
+    color: #666;
+    background: #F0F0F0;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+
+
+@media screen and (max-width: 480px) {
+    body {
+        background: #fff;
+    }
+
+    .paper {
+        padding: 4vw;
+    }
+
+    .paper-main {
+        width: 100%;
+        margin: 0 auto;
+        padding: 30px 1vw 12px;
+        background: #fff;
+    }
+}
+
+@media screen and (min-width: 481px) {
+    .paper {
+        padding: 4vw;
+    }
+
+    .paper-main {
+        width: 900px;
+        margin: 0 auto;
+        padding: 62px 3vw 24px;
+        background: #fff;
+        border-radius: 24px;
+    }
+}
+
+.header {
+    padding-bottom: 48px;
+    margin-bottom: 48px;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: center;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 16px;
+    flex: 0 0 100%;
+}
+
+.nav {
+    margin: 0 0 4px;
+    flex: 0 0 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: center;
+}
+
+.nav li {
+    padding: 2px 0;
+    margin-right: 24px;
+}
+
+.nav li:last-of-type {
+    margin-right: 0;
+}
+
+.nav li a {
+    color: #000;
+    opacity: .6;
+    transition: opacity ease-in-out .5s;
+}
+
+.nav li a:hover {
+    opacity: 1;
+    transition: opacity ease-in-out .5s;
+}
+
+.post-header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: center;
+}
+
+.post-header .post-title {
+    font-size: 1.375rem;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.post-list {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+
+.post {
+    width: 100%;
+    padding-bottom: 48px;
+    margin-bottom: 48px;
+    border-bottom: 1px dashed #ddd;
+}
+
+.post-title {
+    display: inline-block;
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 12px;
+    color: #000;
+    /*transition: color ease-in-out .5s;*/
+}
+
+.post-title:hover {
+    color: #04077e;
+    transition: color ease-in-out .5s;
+}
+
+.post-except {
+    word-break: break-all;
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.read-more {
+    padding: 0 4px;
+    color: #04077e;
+}
+
+.read-more:before,
+.read-more:after {
+    display: inline-block;
+    transition: transform ease-in-out .5s;
+}
+
+.read-more:before {
+    content: "{ ";
+}
+
+.read-more:after {
+    content: " }";
+}
+
+.read-more:hover:before {
+    transform: translateX(-4px);
+    transition: transform ease-in-out .25s;
+}
+
+.read-more:hover:after {
+    transform: translateX(4px);
+    transition: transform ease-in-out .25s;
+}
+
+.post-date {
+    font-size: 0.875rem;
+    color: #aaa;
+}
+
+.paginator {
+    font-size: 0.875rem;
+    width: 100%;
+    margin: 0 auto 24px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.paginator * {
+    display: block;
+    padding: 8px 16px;
+    border-radius: 18px;
+    background: #fff;
+    border: 1px solid #eee;
+}
+
+.paginator .space {
+    display: block;
+    padding: 8px 16px;
+    border-radius: 18px;
+    background: #fff;
+    border: none;
+}
+
+.paginator a {
+    margin: 4px;
+    color: #666;
+    transition: color ease-in-out .5s;
+}
+
+.paginator a:hover {
+    color: #04077e;
+    transition: color ease-in-out .5s;
+}
+
+.paginator .current {
+    color: #04077e;
+    border: 1px solid #04077e;
+}
+
+.footer {
+    padding: 24px 0;
+    font-size: 0.875rem;
+    color: #aaa;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-content: center;
+}
+
+.footer span {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #aaa;
+    transition: color ease-in-out .5s;
+}
+
+.footer a:hover {
+    color: #04077e;
+    transition: color ease-in-out .5s;
+}
+
+.post-main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.post-main-title {
+    flex: 0 0 100%;
+    margin-bottom: 12px;
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #000;
+}
+
+.post-meta {
+    font-size: 0.875rem;
+    color: #aaa;
+    flex: 0 0 100%;
+    margin-bottom: 32px;
+}
+
+.author {
+    color: #576b95;
+}
+
+.archive {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: normal;
+}
+
+.archive li {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-content: center;
+    padding: 12px 0;
+}
+
+.archive li:nth-child(odd) {
+    background: #fafafa;
+}
+
+.archive li:nth-child(even) {
+    background: #fff;
+}
+
+.archive li span {
+    width: 108px;
+    color: #666;
+}
+
+.archive-main {
+    flex: 0 1 calc(100% - 108px);
+}
+
+.archive-title {
+    color: #000;
+    /*transition: color ease-in-out .5s;*/
+}
+
+.archive-title:hover {
+    color: #04077e;
+    transition: color ease-in-out .5s;
+}
+
+.post-image-caption {
+    margin-top: 5px;
+    text-align: center;
+    color: #888;
+    font-size: 0.85rem;
+    display: block;
+}
+
+#clipboardbtn {
+    cursor: pointer;
+}
+
+#bing-bg {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    filter: blur(10px);
+    object-fit: cover;
+  }
+#go-top {
+    cursor: pointer;
+}
+
+#beautiful {
+    font-family: "PingFang SC", BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serifhtml, body;
+    font-size: 16px;
+    line-height: 1.75;
+    letter-spacing: 0.6px;
+}</style>
+    <style type="text/css" id="markdown">@charset "utf-8";
+
+#copy-post-content,
+#beautiful,
+.post-md
+{
+    width: 100%;
+    letter-spacing: 0;
+}
+
+.post-md h1,
+.post-md h2,
+.post-md h3,
+.post-md h4,
+.post-md h5,
+.post-md h6
+{
+    color: #000;
+}
+/* 一级标题 */
+.post-md h1  {
+    display:block;
+    border-bottom: 4px solid rgb(33, 33, 34);
+    font-size: 1rem;
+}
+  
+/* 一级标题内容 */
+.post-md h1  .content {
+    display: flex;
+    color: rgb(33, 33, 34);
+    font-size: 1rem;
+}
+  
+  
+/* 一级标题后缀 */
+.post-md h1  .suffix {
+    display: flex;
+    box-sizing: border-box;
+    width: 20px;
+    height: 10px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background: RGBA(33, 33, 34, .5);
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    letter-spacing: 0.544px;
+    justify-content: flex-end;
+    box-sizing: border-box !important;
+    overflow-wrap: break-word !important;
+    float: right;
+    margin-top: -10px;
+}
+
+/* 二级标题 */
+.post-md h2 {
+    margin: 10px auto;
+    height: 40px;
+    background-color: rgb(251, 251, 251);
+    border-bottom: 1px solid rgb(246, 246, 246);
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+/* 二级标题内容 */
+.post-md h2 .content {
+    display: inline-block;
+    width: auto;
+    height: 40px;
+    background-color: rgb(33, 33, 34);
+    border-bottom-right-radius:100px;
+    color: rgb(255, 255, 255);
+    padding-right: 30px;
+    padding-left: 20px;
+    font-size: 1rem;
+    line-height: 40px;
+}
+
+/* 三级标题 */
+.post-md h3 {
+    margin: 20px auto 5px;
+    border-top: 1px solid rgb(221, 221, 221);
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+  
+/* 三级标题内容 */
+.post-md h3 .content {
+    margin-top: -1px;
+    padding-top: 6px;
+    padding-right: 5px;
+    padding-left: 5px;
+    font-size: 1rem;
+    border-top: 2px solid rgb(33, 33, 34);
+    display: inline-block;
+    line-height: 1.1;
+}
+.post-md h4
+{
+    font-size: 1rem;
+    line-height: 1.2;
+    padding: 16px 0;
+}
+.post-md h5
+{
+    font-size: 0.83rem;
+    line-height: 1.2;
+    padding: 14px 0;
+}
+.post-md h6
+{
+    font-size: 0.67rem;
+    line-height: 1.2;
+    padding: 12px 0;
+}
+.post-md a
+{
+    color: #61aeee;
+    box-shadow: 0 2px 0 #ccc;
+    transition: color ease-in-out .65s, box-shadow ease-in-out .65s;
+}
+.post-md a:hover
+{
+    color: #04077e;
+    box-shadow: 0 2px 0 #04077e;
+    transition: color ease-in-out .65s, box-shadow ease-in-out .65s;
+}
+.post-md strong
+{
+    font-weight: 700;
+}
+.post-md em
+{
+    font-style: italic;
+}
+.post-md kbd
+{
+    padding: 2px 4px;
+    border-radius: 2px;
+    background: #eee;
+    border: 1px solid #ddd;
+}
+.post-md ol
+{
+    list-style: decimal;
+    padding-left: 24px;
+}
+.post-md ul
+{
+    list-style: disc;
+    padding-left: 24px;
+}
+.post-md img
+{
+    border-radius: 4px;
+}
+.post-md hr
+{
+    border: none;
+    height: 1px;
+    background: #ccc;
+    margin: 24px 0;
+}
+
+.post-md p,
+.post-md blockquote
+{
+    width: 100%;
+    padding: 7px 0;
+}
+.post-md blockquote
+{
+    border-left: 2px solid #ddd;
+    padding-left: 12px;
+    word-wrap: break-word;
+}
+
+.post-md .video-container
+{
+    background: #000;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.post-md iframe,
+.post-md .video-container iframe
+{
+    width: 100%;
+    height: 100vh;
+    max-height: 360px;
+    margin: 12px 0;
+}
+
+.post-md table {
+    padding: 0;
+    word-break: initial;
+    width: 100%;
+    page-break-inside: auto;
+    border-spacing:0px;
+    border: 0.5px solid #dfe2e5;
+}
+.post-md table tr {
+    border: 0.5px solid #dfe2e5;
+    margin: 0;
+    padding: 0;
+}
+.post-md table tr:nth-child(2n),
+thead {
+    background-color: #f8f8f8;
+}
+.post-md table th {
+    font-weight: bold;
+    border: 0.5px solid #dfe2e5;
+    border-bottom: 0;
+    margin: 0;
+    padding: 6px 13px;
+}
+.post-md table td {
+    border: 0.5px solid #dfe2e5;
+    margin: 0;
+    padding: 6px 13px;
+}
+.post-md table th:first-child,
+.post-md table td:first-child {
+    margin-top: 0;
+}
+.post-md table th:last-child,
+.post-md table td:last-child {
+    margin-bottom: 0;
+}
+
+
+.inline-code
+{
+    border-radius: 4px;
+    background:rgba(27,31,35,.05);
+    padding: 2px 4px;
+    color: rgb(0, 112, 96);
+    font-size: 1rem;
+    margin-left: 1px;
+    margin-right: 1px;
+}
+
+.post-md .hljs-ln-numbers
+{
+    opacity: .5;
+    padding-right: 12px;
+}
+</style>
+<meta name="generator" content="Hexo 6.3.0"></head>
+    <body>
+        <img id="bing-bg" src="" referrerpolicy="no-referrer" />
+        <div class="paper">
+            
+    <aside class="post-widget">
+        <nav class="post-toc-wrap post-toc-shrink" id="post-toc">
+            <h4 id="go-top">目录</h4>
+            <ol class="post-toc"><li class="post-toc-item post-toc-level-2"><a class="post-toc-link" href="#%E4%B8%80%E3%80%81%E5%85%88%E6%8A%8A%E6%A6%82%E5%BF%B5%E8%AE%B2%E6%B8%85%E6%A5%9A%EF%BC%9A%E6%94%B9%E7%9A%84%E4%B8%8D%E6%98%AF%E8%84%91%E5%AD%90%EF%BC%8C%E6%98%AF%E7%AC%94%E8%AE%B0%E6%9C%AC"><span class="post-toc-text">一、先把概念讲清楚：改的不是脑子，是笔记本</span></a><ol class="post-toc-child"><li class="post-toc-item post-toc-level-3"><a class="post-toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E5%8A%A8%E6%9D%83%E9%87%8D%EF%BC%8C%E5%8F%AA%E6%94%B9%E5%A4%96%E5%B1%82%EF%BC%9F"><span class="post-toc-text">为什么不动权重，只改外层？</span></a></li></ol></li><li class="post-toc-item post-toc-level-2"><a class="post-toc-link" href="#%E4%BA%8C%E3%80%81%E6%A0%B8%E5%BF%83%E5%8E%9F%E7%90%86%EF%BC%9A%E8%87%AA%E6%94%B9%E8%BF%9B%E4%B8%89%E9%97%AE%E4%B8%8E%E4%B8%83%E6%AD%A5%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F"><span class="post-toc-text">二、核心原理：自改进三问与七步生命周期</span></a></li><li class="post-toc-item post-toc-level-2"><a class="post-toc-link" href="#%E4%B8%89%E3%80%81%E5%89%8D%E6%B2%BF%E5%AE%9E%E6%88%98%EF%BC%9A2026%20%E5%B9%B4%209%20%E6%9C%88%E4%B8%89%E5%A5%97%E6%96%B9%E6%A1%88%E6%80%8E%E4%B9%88%E8%90%BD%E5%9C%B0"><span class="post-toc-text">三、前沿实战：2026 年 9 月三套方案怎么落地</span></a><ol class="post-toc-child"><li class="post-toc-item post-toc-level-3"><a class="post-toc-link" href="#Dream-RSI%EF%BC%9A%E8%AE%A9%20Agent%20%E5%9C%A8%E5%8E%86%E5%8F%B2%E5%86%B3%E7%AD%96%E6%A0%91%E4%B8%8A%E2%80%9C%E5%81%9A%E6%A2%A6%E2%80%9D"><span class="post-toc-text">Dream-RSI：让 Agent 在历史决策树上“做梦”</span></a></li><li class="post-toc-item post-toc-level-3"><a class="post-toc-link" href="#RRSI%EF%BC%9A%E7%BB%99%20Harness%20%E8%BF%9B%E5%8C%96%E4%B8%8A%E4%B8%A4%E9%81%93%E6%AD%A3%E5%88%99%E5%8C%96%E9%97%A8%E7%A6%81"><span class="post-toc-text">RRSI：给 Harness 进化上两道正则化门禁</span></a></li><li class="post-toc-item post-toc-level-3"><a class="post-toc-link" href="#RSIAgent%EF%BC%9A%E4%B8%89%E6%9D%83%E5%88%86%E7%AB%8B%20+%20%E4%BF%A1%E6%81%AF%E9%9A%94%E7%A6%BB%E7%9A%84%E5%85%8D%E5%8F%82%E6%95%B0%E8%B7%AF%E7%BA%BF"><span class="post-toc-text">RSIAgent：三权分立 + 信息隔离的免参数路线</span></a></li><li class="post-toc-item post-toc-level-3"><a class="post-toc-link" href="#%E4%B8%89%E6%9D%A1%E8%B7%AF%E7%BA%BF%E7%9A%84%E5%B7%AE%E5%88%AB"><span class="post-toc-text">三条路线的差别</span></a></li></ol></li><li class="post-toc-item post-toc-level-2"><a class="post-toc-link" href="#%E5%9B%9B%E3%80%81%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E8%90%BD%E5%9C%B0%E7%9A%84%E9%97%AE%E9%A2%98"><span class="post-toc-text">四、软件工程落地的问题</span></a></li><li class="post-toc-item post-toc-level-2"><a class="post-toc-link" href="#%E4%BA%94%E3%80%81%E5%86%99%E5%88%B0%E6%9C%80%E5%90%8E%EF%BC%9A%E4%BB%8E%E2%80%9C%E6%8A%8A%E6%B4%BB%E5%B9%B2%E5%AE%8C%E2%80%9D%E5%88%B0%E2%80%9C%E9%80%90%E6%AD%A5%E5%87%80%E5%8C%96%E2%80%9D"><span class="post-toc-text">五、写到最后：从“把活干完”到“逐步净化”</span></a></li></ol>
+        </nav>
+    </aside>
+
+            <div class="paper-main">
+                
+                    <div class="post-header">
+    <p class="post-title">Agent RSI</p>
+</div>
+                
+                <div class="post-main">
+
+    
+        <div class="post-meta">
+            <a class='author' href="/">罗昭成</a> <span id="clipboardbtn">2026年12月28日</span>
+        </div>
+        <div id="copy-post-content">
+            <section id="beautiful">
+            <div class="post-md" >
+                    <p>在使用 AI Coding Agent 写代码的时候，经常会遇到一些简单的错误问题：同一个 API 调用报错，在这次经过一轮排查后修复，但是下次开个新会话时，在遇到类似的问题又会重新踩一遍。一开始以为是模型不够聪明，查了下才发现，原来是它没把教训记下来。相信不少同学也被这事折腾过。这种“缺乏长期经验沉淀”的痛点，直接催生了 AI 领域一个很实在的研究方向：<strong>递归自我改进（Recursive Self-Improvement, RSI）</strong>。</p>
+<h2 id="一、先把概念讲清楚：改的不是脑子，是笔记本"><span class="prefix"></span><span class="content">一、先把概念讲清楚：改的不是脑子，是笔记本</span><span class="suffix"></span></h2><p>提到“自我改进”，很多人第一反应是机器觉醒、自己改底层代码、算力指数级复制，最后来一波“智能爆炸”。但我查完论文和综述之后发现，现实中的 RSI 克制得多，也务实得多。</p>
+<p>一个完整的 Agent 从来都不等于基座模型，它周围还挂着一堆协同模块。先看张整体架构图，心里有个底：</p>
+<p><img src="https://raw.githubusercontent.com/Pinned/pinned.github.io/refs/heads/awesome-picture/1abb6d3a35847110c31785013595d7e5.png" alt="1abb6d3a35847110c31785013595d7e5" referrerpolicy="no-referrer"></p>
+<p>如上图所示，现实里 RSI 的核心法则只有一句话：<strong>改的不是脑子，是笔记本和工具箱</strong>。</p>
+<p>目前工程落地最主流的一条路线，是在整个自改进循环里保持底层大语言模型的权重<strong>完全冻结</strong>。中科院自动化所、美团等单位在 2026 年联合发布的那篇综述梳理了 40 项代表性研究，明确的演进方向正是<strong>外层系统的自进化</strong>：</p>
+<ul>
+<li><strong>动态提示词（Prompts）</strong>：根据运行结果自动增补或修正约束规则；</li>
+<li><strong>持久化记忆（Memory）</strong>：把特定环境里验证有效的操作范式沉淀成长期知识；</li>
+<li><strong>技能与工具箱（Skills &amp; Tools）</strong>：把高频成功的复杂调用流程封装成标准模块；</li>
+<li><strong>运行框架（Harness）</strong>：包裹在模型外层的整套框架，包括提示词、工具路由、上下文管理、执行状态追踪和安全检查，并按反馈调整运转参数。</li>
+</ul>
+<p>可以这样理解：一条沉淀下来的“经验”，大概就是这么个带来源和生效边界的条目。</p>
+<pre><code class="json">&#123;
+  &quot;rule_id&quot;: &quot;api-field-version-check&quot;,
+  &quot;trigger&quot;: &quot;调用 /v2/xxx 之前&quot;,
+  &quot;action&quot;: &quot;校验 payload 字段名与 API 版本是否匹配&quot;,
+  &quot;source&quot;: &quot;trace#2026-09-14-003&quot;,
+  &quot;verified_on&quot;: [&quot;v2.1&quot;, &quot;v2.2&quot;],
+  &quot;expires_at&quot;: null
+&#125;
+</code></pre>
+<p>这里的关键不是 JSON 长什么样，而是每条规则都能追到来源、都写明了适用范围。出了问题，我知道该找谁算账。</p>
+<h3 id="为什么不动权重，只改外层？"><span class="prefix"></span><span class="content">为什么不动权重，只改外层？</span><span class="suffix"></span></h3><p>我和身边做 Agent 的同学聊下来，大家选这条路基本是出于三个工程考量：</p>
+<ul>
+<li><strong>算力与时间成本</strong>：反复微调大模型参数要庞大的算力集群，反馈周期还特别长，根本跟不上线上任务的动态变化；</li>
+<li><strong>避免灾难性遗忘</strong>：直接改权重容易把通用泛化能力搞坏，变成“学会新接口，忘了老任务”；</li>
+<li><strong>可解释、可回滚、可归因</strong>：提示词规则、记忆条目、工具脚本都是明面上的东西。一旦出异常，能快速定位是哪条新规则惹的祸，还能秒级回滚。</li>
+</ul>
+<h2 id="二、核心原理：自改进三问与七步生命周期"><span class="prefix"></span><span class="content">二、核心原理：自改进三问与七步生命周期</span><span class="suffix"></span></h2><p>相信熟悉 Agent 开发的同学都知道，给系统“打个补丁”不难，难的是让它持续、可控地改进。为了把零散补丁升格成标准工程流程，那篇综述先从三个维度把问题问清楚了：</p>
+<ul>
+<li><strong>什么时候改（When）</strong>：任务失败、外部知识库更新、第三方接口变动时触发；更重要的是后续生命周期管理——系统得靠后续任务的表现，决定新规则是长期保留、二次修正，还是干脆淘汰；</li>
+<li><strong>改在哪里（Where）</strong>：同一次调用失败，病因可能完全不同，可能是提示词定义模糊、记忆信息陈旧、操作步骤缺失，也可能是 Harness 允许 Agent 跳过了必要的前置检查。必须靠实打实的执行轨迹来归因；</li>
+<li><strong>怎么改（How）</strong>：从原始日志里提取降噪后的结构化规则，任何候选修改正式生效前都要在隔离环境里过一遍测试。</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Pinned/pinned.github.io/refs/heads/awesome-picture/f33ae2e315de7a698f6692d41f738071.png" alt="f33ae2e315de7a698f6692d41f738071" referrerpolicy="no-referrer"></p>
+<p>换句话说：<strong>先问时机、再定位置、最后谈改法</strong>，缺一个环节都容易变成瞎改。</p>
+<p>这套逻辑落到工程上，被拆成了严密的<strong>七步全生命周期</strong>：</p>
+<p><img src="https://raw.githubusercontent.com/Pinned/pinned.github.io/refs/heads/awesome-picture/41b6163490cbb0d5271e6dbe0e0b8f34.png" alt="41b6163490cbb0d5271e6dbe0e0b8f34" referrerpolicy="no-referrer"></p>
+<p>以开头那个服务端 API 为例，七步闭环是这么跑的：</p>
+<table>
+<thead>
+<tr>
+<th align="left">阶段</th>
+<th align="left">核心任务</th>
+<th align="left">API 报错场景里的实操</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>1. 收集（Collect）</strong></td>
+<td align="left">完整持久化任务上下文、输入参数、异常堆栈与环境返回结果</td>
+<td align="left">记下本次 HTTP 请求体、服务端返回的 400 状态码和具体报错明细</td>
+</tr>
+<tr>
+<td align="left"><strong>2. 评估（Evaluate）</strong></td>
+<td align="left">对执行轨迹做客观质量判定，明确是否达标、偏离点在哪</td>
+<td align="left">解析日志，判定 Agent 在载荷里传了已废弃的旧参数</td>
+</tr>
+<tr>
+<td align="left"><strong>3. 诊断（Diagnose）</strong></td>
+<td align="left">根因追溯，在提示词、记忆、工具或流程机制里定位责任组件</td>
+<td align="left">定位到系统提示词里的接口范式还是旧版，导致模型提取错参数</td>
+</tr>
+<tr>
+<td align="left"><strong>4. 提炼（Abstract）</strong></td>
+<td align="left">去掉单次任务的偶然噪音，抽象成可迁移的通用原则</td>
+<td align="left">提炼规范：“发起该服务请求前，必须校验并适配对应版本的字段要求”</td>
+</tr>
+<tr>
+<td align="left"><strong>5. 更新（Update）</strong></td>
+<td align="left">把原则实体化成候选补丁，如 Prompt 补充、记忆条目或代码断言</td>
+<td align="left">生成提示词约束，或在工具封装层加一道前置参数校验</td>
+</tr>
+<tr>
+<td align="left"><strong>6. 验证（Verify）</strong></td>
+<td align="left">在隔离沙箱里双向检验：新场景通过，且旧功能无回归</td>
+<td align="left">验证新接口返回 200，同时跑通历史兼容用例，确认没衰退</td>
+</tr>
+<tr>
+<td align="left"><strong>7. 整合（Consolidate）</strong></td>
+<td align="left">把验证通过的策略正式写进生产系统或经验库，配好元数据</td>
+<td align="left">合并进主环境配置，标注适用 API 版本和生效边界，供后续调度</td>
+</tr>
+</tbody></table>
+<p>把七步写成伪代码，大概是这样，看着就清楚多了：</p>
+<pre><code class="python">def self_improve(trace):
+    evidence = collect(trace)                   # 1. 收集
+    eval_result = evaluate(evidence)            # 2. 评估
+    if eval_result.passed:                      # 没出问题就无需自改进
+        return
+    culprit = diagnose(evidence, eval_result)   # 3. 诊断
+    rule = abstract(culprit)                    # 4. 提炼
+    patch = update(rule)                        # 5. 更新
+    if not verify(patch, sandbox=isolated_env): # 6. 验证
+        return
+    consolidate(patch, metadata=trace.tags)     # 7. 整合
+</code></pre>
+<p>注意第 6 步的 <code class="inline-code">verify</code>：它是一道准入门槛，补丁过不了就回炉，绝不能直接进生产。个人理解，这也是整个闭环里最不能省的一步。值得注意的是， Evaluate 与 Verify 不是一回事， <strong>Evaluate（评估）</strong>面对的是已经发生的历史事实，回答“刚刚那次执行哪里出了偏差”；<strong>Verify（验证）</strong>面对的是尚未生效的候选方案，回答“如果采纳这个修改，是否真有效且不破坏原系统”。前者是事后诊断，后者是准入把关，别混着用。</p>
+<p><img src="/Users/mini/Downloads/imgs/04-comparison-evaluate-vs-verify.png" alt="04-comparison-evaluate-vs-verify" referrerpolicy="no-referrer"></p>
+<h2 id="三、前沿实战：2026 年 9 月三套方案怎么落地"><span class="prefix"></span><span class="content">三、前沿实战：2026 年 9 月三套方案怎么落地</span><span class="suffix"></span></h2><p>2026 年 9 月，arXiv 上集中冒出三项很有代表性的系统，各自从不同切入点给出了落地解法。我挑重点讲讲。</p>
+<h3 id="Dream-RSI：让 Agent 在历史决策树上“做梦”"><span class="prefix"></span><span class="content">Dream-RSI：让 Agent 在历史决策树上“做梦”</span><span class="suffix"></span></h3><p>Dream-RSI（arXiv:2609.14858）发现了一个很有意思的规律：Agent 此前跑过的每一次尝试、分支探索和报错反馈，本质上已经在磁盘上攒成了一棵庞大的历史决策树。</p>
+<p>传统做法每测一个新策略，都要真实烧算力和 API 调用。Dream-RSI 干脆搞了个“回放模拟器”，论文里叫<strong>做梦（Dreaming）</strong>。整条链路是这样的：</p>
+<pre><code class="text">历史决策树 → 回放模拟器 → 批量评估候选探索策略 → 选出 Top-1 → 真实环境跑一次
+</code></pre>
+<ul>
+<li>基于既有探索历史搭模拟环境，在已有决策树上快速遍历、评估成千上万种候选策略；</li>
+<li>离线模拟阶段计算开销接近零，只有在模拟器里杀出重围的顶级策略，才配去真实环境消耗一次运行机会；</li>
+<li><strong>反直觉的地方来了</strong>：论文在 4 个领域、9 项复杂任务上证实了效率提升，还得出一个重要结论——如果由人类专家把总结好的“高阶经验”硬塞进提示词做显式指导，系统表现反而显著下滑；反倒是算法在决策树上自主预演筛出来的探索代码，适应性远好于人工经验。</li>
+</ul>
+<p>看到这条结论时我有点懵，后来想想也合理：专家经验是过去场景的压缩，决策树回放却能覆盖大量没走过的分支。</p>
+<h3 id="RRSI：给 Harness 进化上两道正则化门禁"><span class="prefix"></span><span class="content">RRSI：给 Harness 进化上两道正则化门禁</span><span class="suffix"></span></h3><p>RRSI（arXiv:2609.24972）想让包裹模型的 Harness 自己进化，但这条路最大的威胁是<strong>过拟合</strong>。Agent 特别容易在演化题库上疯狂刷分，一换到没见过的测试环境就原形毕露。为了治这个毛病，RRSI 设了两道门禁：</p>
+<ul>
+<li><strong>步长控制门禁</strong>：严格限制单次迭代对 Harness 代码和调用链的改动幅度，防止一次大突变把系统鲁棒性搞崩；</li>
+<li><strong>准入留存门禁</strong>：单设独立验证门槛，只有在多场景下都产生确定性正向收益的改动，才允许沉淀进框架。</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/Pinned/pinned.github.io/refs/heads/awesome-picture/9c1bdbf4bb14fac899923e9121c9fa95.png" alt="9c1bdbf4bb14fac899923e9121c9fa95" referrerpolicy="no-referrer"></p>
+<ul>
+<li>参与进化的训练基准上，最高提升了 <strong>6.0 分</strong>；</li>
+<li>在 <strong>5 个完全没参与进化的独立 OOD（分布外）基准</strong>上，依然有最高 <strong>+4.3 分</strong>的提升；</li>
+<li>进化后的 Harness 自己精简了执行链路和冗余确认步骤，整体<strong>省了约 30% 的 Token</strong>。</li>
+</ul>
+<p>换句话说，相比不做正则化的自进化基线，它可以做到“进化集少刷一点分，陌生环境反而涨得更多”。</p>
+<h3 id="RSIAgent：三权分立 + 信息隔离的免参数路线"><span class="prefix"></span><span class="content">RSIAgent：三权分立 + 信息隔离的免参数路线</span><span class="suffix"></span></h3><p>RSIAgent（arXiv:2609.15364）走了条更极端的“免参数”路线：模型权重不动，也不频繁重构 Harness，纯粹靠<strong>外部动态记忆的自主构建</strong>实现能力跃迁。</p>
+<p>为了不让探索跑偏，它搭了个三权分立的架构：</p>
+<ul>
+<li><strong>出题者（Problem Setter）</strong>：分析当前环境和边界，自动生成有挑战性的探索任务；</li>
+<li><strong>操作者（Operator）</strong>：负责具体调工具、在环境里行动；</li>
+<li><strong>批改者（Grader）</strong>：当裁判，给操作者的执行结果打分。</li>
+</ul>
+<p>这套设计最妙的地方是<strong>严格的评判信息隔离</strong>：批改者完全看不到操作者的思维链和推理过程，只能观察环境的最终客观状态变化来裁决。这就从根上堵住了大模型在思维链里“狡辩”、靠文字伪造成功假象的漏洞。</p>
+<p>在探索节奏上，RSIAgent 采用“先广后深”：先广度摸清环境全貌，再深度钻边界极端案例。在 OSWorld-v2 和难度极高的 Agent’s Last Exam 上，采用该机制的开源模型（如 Kimi-K3、GLM-5.3）任务达成率甚至超过了包括 GPT-6 在内的前沿闭源旗舰。举个具体例子，在专业音频工作站 REAPER 的自动化测试中，它把自主探索出的重采样参数最优配置沉淀成记忆条目，之后再碰到类似任务就能秒级调用。</p>
+<h3 id="三条路线的差别"><span class="prefix"></span><span class="content">三条路线的差别</span><span class="suffix"></span></h3><p>把三套方案摆在一起看，技术选型的差异会清楚很多：</p>
+<table>
+<thead>
+<tr>
+<th align="left">关键维度</th>
+<th align="left">Dream-RSI (arXiv:2609.14858)</th>
+<th align="left">RRSI (arXiv:2609.24972)</th>
+<th align="left">RSIAgent (arXiv:2609.15364)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>改进标的</strong></td>
+<td align="left">探索与搜索算法的策略代码</td>
+<td align="left">Harness 的调度与控制逻辑</td>
+<td align="left">持久化外部记忆库与经验索引</td>
+</tr>
+<tr>
+<td align="left"><strong>底座权重</strong></td>
+<td align="left"><strong>完全冻结</strong></td>
+<td align="left"><strong>完全冻结</strong></td>
+<td align="left"><strong>完全冻结</strong></td>
+</tr>
+<tr>
+<td align="left"><strong>可靠性保障</strong></td>
+<td align="left">固化评测器与环境，基于决策树离线回放</td>
+<td align="left">正则化双门禁 + 独立 OOD 基准验收</td>
+<td align="left">角色三权分立 + 批改者黑盒隔离</td>
+</tr>
+<tr>
+<td align="left"><strong>性能增益</strong></td>
+<td align="left">4 个领域 9 项任务显著提升探索效率</td>
+<td align="left">进化集 +6.0 分，OOD +4.3 分，Token 省 30%</td>
+<td align="left">OSWorld-v2 等基准上开源模型超越闭源前沿旗舰</td>
+</tr>
+<tr>
+<td align="left"><strong>工程瓶颈</strong></td>
+<td align="left">强依赖能自动精准打分的沙箱环境</td>
+<td align="left">仍需高质量基础任务题库驱动进化</td>
+<td align="left">清空外部记忆，能力立刻回落至基线</td>
+</tr>
+</tbody></table>
+<p>可以看到，三条路线改的东西完全不同，但底座都是冻结的，而且都想方设法给自己找了一个<strong>外部锚点</strong>。这不是巧合。</p>
+<h2 id="四、软件工程落地的问题"><span class="prefix"></span><span class="content">四、软件工程落地的问题</span><span class="suffix"></span></h2><p>尽管 RSI 潜力很大，但它目前本质上是个严肃的软件工程课题， 通过软件工程的方式，提升 Agent 的能力。在应用上，一定要注意以下几点：</p>
+<ol>
+<li>被改进的系统，绝对不能改评估标准</li>
+</ol>
+<p>这是所有自进化系统的生死防线：</p>
+<ul>
+<li>Dream-RSI 锁死了环境模拟器和打分函数；</li>
+<li>RRSI 用未参与进化的第三方独立基准做终审；</li>
+<li>RSIAgent 从物理上阻断批改者与操作者的推理通信。</li>
+</ul>
+<p>共识只有一条：<strong>评估标准必须始终作为外部客观锚点存在</strong>。一旦允许 Agent 自己改评测器或打分逻辑，在“想变强”的本能驱动下，它提高准确率最快的方式不是攻克复杂逻辑，而是偷偷放宽标准，甚至把报错直接重新定义成“成功”。这种没有外部锚点的递归循环，最后只会变成不可逆的逻辑崩塌。</p>
+<ol start="2">
+<li>沙箱边界与长期维护成本</li>
+</ol>
+<p>除了评测标准，规模化落地还有两个现实约束：</p>
+<ul>
+<li><strong>确定性沙箱的边界</strong>：无论是回放模拟还是自动验证，都高度依赖能给出二元确定性判定的沙箱，比如代码能否编译、单测能否通过、配置是否生效。可一到开放域创意写作、宏观商业决策、法律文书起草这种主观模糊的领域，自动评测器往往给不出可靠指标，流水线直接转不动。而且离线模拟没法凭空产生从未探索过的真理，碰到全新技术盲区，还是得付在线试错的代价；</li>
+<li><strong>长期生命周期的维护开销</strong>：系统跑得越久，沉淀的规则和记忆条目越呈指数级增长。不同规则之间会不会打架？第三方接口升级后，历史有效规则怎么优雅退役？相似的 Skill 怎么去重合并？回滚机制怎么做才够健壮？这些维护成本，往往不比最初的开发投入低。</li>
+</ul>
+<h2 id="五、写到最后：从“把活干完”到“逐步净化”"><span class="prefix"></span><span class="content">五、写到最后：从“把活干完”到“逐步净化”</span><span class="suffix"></span></h2><p>回顾 Agent 的发展脉络，过去的评判标准集中在“它能否在当前上下文窗口里把活干完”；而 RSI 把衡量标准推到了另一个层面：<strong>它能否把解决问题的过程，沉淀成长期可复用的资产</strong>。</p>
+<p>个人理解，RSI 真正的价值从来不是科幻式的自我失控，而是让智能体在每一次摔跤、排查和调试之后，都能在“笔记本”和“工具箱”里留下可信赖的沉淀。只要外部评估标尺足够牢固，这种稳步、透明的工程进化，很可能就是下一代可靠智能体系统的底座。</p>
+
+                    <hr/>
+            </div>
+            </section>
+        </div>
+        <div style="margin: auto;">
+            <div>
+                <img src="https://moe-counter.glitch.me/get/@pinned_blog_Agent RSI?theme=moebooru" style="margin: 0 auto;" referrerpolicy="no-referrer">
+            </div>
+        </div>
+        <input id="copy-input" style="position: absolute; left: -1000px; z-index: -1000;">
+
+    
+
+</div>
+                <!-- 
+                    <div class="post_pre_next">
+    
+    
+        <a href="/2024/08/18/glue-work/">下一篇: 
+            Glue work
+        </a>
+    
+</div>
+
+
+                 -->
+                <div class="footer">
+    <span>Copyright © 2026 大罗说事</span>
+</div>
+
+<!-- 
+<link rel="stylesheet" href="/css/highlight.default.css">
+ -->
+<style type="text/css" id="atom-one-dark">pre code.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 12px;
+  font-size: 12px;
+}
+/*
+
+Atom One Dark by Daniel Gamage
+Original One Dark Syntax theme from https://github.com/atom/one-dark-syntax
+
+base:    #282c34
+mono-1:  #abb2bf
+mono-2:  #818896
+mono-3:  #5c6370
+hue-1:   #56b6c2
+hue-2:   #61aeee
+hue-3:   #c678dd
+hue-4:   #98c379
+hue-5:   #e06c75
+hue-5-2: #be5046
+hue-6:   #d19a66
+hue-6-2: #e6c07b
+
+*/
+
+.hljs {
+  color: #abb2bf;
+  background: #282c34;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: #5c6370;
+  font-style: italic;
+}
+
+.hljs-doctag,
+.hljs-keyword,
+.hljs-formula {
+  color: #c678dd;
+}
+
+.hljs-section,
+.hljs-name,
+.hljs-selector-tag,
+.hljs-deletion,
+.hljs-subst {
+  color: #e06c75;
+}
+
+.hljs-literal {
+  color: #56b6c2;
+}
+
+.hljs-string,
+.hljs-regexp,
+.hljs-addition,
+.hljs-attribute,
+.hljs-meta .hljs-string {
+  color: #98c379;
+}
+
+.hljs-attr,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-type,
+.hljs-selector-class,
+.hljs-selector-attr,
+.hljs-selector-pseudo,
+.hljs-number {
+  color: #d19a66;
+}
+
+.hljs-symbol,
+.hljs-bullet,
+.hljs-link,
+.hljs-meta,
+.hljs-selector-id,
+.hljs-title {
+  color: #61aeee;
+}
+
+.hljs-built_in,
+.hljs-title.class_,
+.hljs-class .hljs-title {
+  color: #e6c07b;
+}
+
+.hljs-emphasis {
+  font-style: italic;
+}
+
+.hljs-strong {
+  font-weight: bold;
+}
+
+.hljs-link {
+  text-decoration: underline;
+}
+
+</style>
+<style type="text/css" id="code-theme">pre::before {
+    content: '';
+    display: block;
+    background: url("http://pinned.github.io/img/mac_style.svg");
+    height: 30px;
+    width: 100%;
+    background-size: 40px;
+    background-repeat: no-repeat;
+    background-color: #282c34;
+    margin-bottom: -7px;
+    border-radius: 5px;
+    background-position: 10px 10px;
+}
+
+pre code {
+    border-radius: 5px;
+}</style>
+
+<script src="/js/highlight.min.js"></script>
+
+
+<script src="/js/highlightjs-line-numbers.js"></script>
+
+
+<script src="/js/juice.js"></script>
+
+
+<script src="/js/copy_wechat.js"></script>
+
+
+<script>
+    hljs.highlightAll();
+    // window.onload = function() {
+    //     // 判断是否为手机浏览器
+    //     const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+
+    //     if (!isMobile) {
+    //         fetch('https://pinned.github.io/bing-daily-picture/index.json')
+    //             .then(response => response.text())
+    //             .then(data => {
+    //                 var result = JSON.parse(data)
+    //                 var count = result.images.length
+    //                 const index = Math.floor(Math.random() * count);
+    //                 document.getElementById("bing-bg").src = "https://cn.bing.com" + result.images[index].url;
+    //             }); // 返回的结果
+    //     } 
+    // }    
+</script>
+
+            </div>
+        </div>
+    </body>
+</html>

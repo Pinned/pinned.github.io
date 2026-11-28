@@ -714,27 +714,29 @@ thead {
     
     
     <div class="post">
-        <a class="post-title" href="/2019/08/10/Android-network-security-configuration/">Android Network security configuration</a>
+        <a class="post-title" href="/2022/06/29/Android-VM/">这么多年，Android 虚拟机到底干了些什么？</a>
         <div class="post-except">
             
-                The Network Security Configuration feature lets apps customize their network security settings in a safe, declarative configuration file without modifying app code. These settings can be configured for specific domains and for a specific ap
+                在 Android 操作系统中，有一个非常重要的核心部分： Android Runtime。说到这个，我相信很多人都听到过 Dalvik、ART、JIT 以及 AOT。或许好多人也和我之前一样，并不了解这些名词，以及这些名词背后做了些什么事情。本文从笔者了解到的信息，记录了 Android Runtime 中设计的一些概念，以及应用。
+1. 虚拟机在了解上面提到的名词之前，我们需要先知道什么是虚拟机， 它和 Android 又有什么样的渊源。
+在 2017 年的 Google
             
-            <a class="read-more" href="/2019/08/10/Android-network-security-configuration/"> ... </a>
+            <a class="read-more" href="/2022/06/29/Android-VM/"> ... </a>
         </div>
-        <div class="post-date">2019.08.10</div>
+        <div class="post-date">2022.06.30</div>
     </div>
     
     
     
     
     <div class="post">
-        <a class="post-title" href="/2019/08/10/Android-network-Configuration/">Android 网络配置</a>
+        <a class="post-title" href="/2019/08/09/Android-network-Configuration/">Android 网络配置</a>
         <div class="post-except">
             
                 HTTP 与 HTTPS自2017年1月1日开始，苹果要求所有的APP都要使用 HTTPS 进行网络请求，否则无法上架。但是 HTTPS 在 2000 年就已经确定下来。10多年过去，现在依然还有很多网站使用着 HTTP 协议。
 HTTP协议以明文方式发送内容，不提供任何方式的数据加密，如果攻击者截取了Web浏览器和网站服务器之间的传输报文，就可以直接读懂其中的信息。为了数据传输的安全，HTTPS在HTTP的基础上加入了SSL协议，SSL依靠证书来验证服务器的身份，并为浏览器
             
-            <a class="read-more" href="/2019/08/10/Android-network-Configuration/"> ... </a>
+            <a class="read-more" href="/2019/08/09/Android-network-Configuration/"> ... </a>
         </div>
         <div class="post-date">2019.08.10</div>
     </div>
@@ -743,14 +745,28 @@ HTTP协议以明文方式发送内容，不提供任何方式的数据加密，�
     
     
     <div class="post">
-        <a class="post-title" href="/2019/05/21/Android-camera-preview/">Android Camera Preview</a>
+        <a class="post-title" href="/2019/08/09/Android-network-security-configuration/">Android Network security configuration</a>
+        <div class="post-except">
+            
+                The Network Security Configuration feature lets apps customize their network security settings in a safe, declarative configuration file without modifying app code. These settings can be configured for specific domains and for a specific ap
+            
+            <a class="read-more" href="/2019/08/09/Android-network-security-configuration/"> ... </a>
+        </div>
+        <div class="post-date">2019.08.10</div>
+    </div>
+    
+    
+    
+    
+    <div class="post">
+        <a class="post-title" href="/2019/05/20/Android-camera-preview/">Android Camera Preview</a>
         <div class="post-except">
             
                 Android Camera Preview现如今，每一台Android设备基本都有多个摄像头，基本可以分为两类，前置摄像头与后置摄像头。在API中，每一个摄像头硬件，称之为一个 CameraDevice。我们开发者关心的是，每一个 CameraDevice 同时会输出多个数据流。
 
 此图来源于 Google I&#x2F;O 2018， 从图中，可以看到，摄像头获取到的数据流会转换不同的数据流来交由不同的逻辑模块进行处理。为什么会这样子做呢？在不用的场景中，数据可能会有不同
             
-            <a class="read-more" href="/2019/05/21/Android-camera-preview/"> ... </a>
+            <a class="read-more" href="/2019/05/20/Android-camera-preview/"> ... </a>
         </div>
         <div class="post-date">2019.05.21</div>
     </div>
@@ -759,13 +775,13 @@ HTTP协议以明文方式发送内容，不提供任何方式的数据加密，�
     
     
     <div class="post">
-        <a class="post-title" href="/2017/10/15/gradlew%20source%20analyze/">gradlew 源码分析</a>
+        <a class="post-title" href="/2017/10/14/gradlew%20source%20analyze/">gradlew 源码分析</a>
         <div class="post-except">
             
                 gradlew 源码分析使用Android Studio 新建一个项目，会默认使用gradle编译项目。在编译的时候可以使用：gradle assembleRelease, 当然，如果没有安装gradle的时候，也可以使用项目文件夹下面的gradlew进行编译。
 可以看到gradlew是一个shell脚本，他读取了系统的一些环境变量，并运行了gradle&#x2F;wrapper&#x2F;gradle-wrapper.jar文件的org.gradle.wrapper.Gra
             
-            <a class="read-more" href="/2017/10/15/gradlew%20source%20analyze/"> ... </a>
+            <a class="read-more" href="/2017/10/14/gradlew%20source%20analyze/"> ... </a>
         </div>
         <div class="post-date">2017.10.15</div>
     </div>
@@ -774,7 +790,7 @@ HTTP协议以明文方式发送内容，不提供任何方式的数据加密，�
     
     
     <div class="post">
-        <a class="post-title" href="/2017/02/10/proguard-translate/">Proguard 翻译</a>
+        <a class="post-title" href="/2017/02/09/proguard-translate/">Proguard 翻译</a>
         <div class="post-except">
             
                 [译] ProGuard 选项
@@ -785,7 +801,7 @@ Input&#x2F;Output Options@filename简短版 -include filename
 -basedirectory directoryname指定当前配置文件中所有相对文件路径的基础目录
 -injars class_path指定需要处理的 jar&#x2F;aa
             
-            <a class="read-more" href="/2017/02/10/proguard-translate/"> ... </a>
+            <a class="read-more" href="/2017/02/09/proguard-translate/"> ... </a>
         </div>
         <div class="post-date">2017.02.10</div>
     </div>
@@ -797,7 +813,7 @@ Input&#x2F;Output Options@filename简短版 -include filename
     
     
     <div class="post">
-        <a class="post-title" href="/2016/10/21/ubuntu-install-tensorflow/">Ubuntu 安装 Tensorflow</a>
+        <a class="post-title" href="/2016/10/20/ubuntu-install-tensorflow/">Ubuntu 安装 Tensorflow</a>
         <div class="post-except">
             
                 首先贴一下官方GET STARTED地址： 传送门
@@ -813,7 +829,7 @@ sudo apt-get install python-pip python-dev
 // Ubuntu/Linux 64-bit, CPU only, Python 2.7
 export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.11.0rc0-cp
             
-            <a class="read-more" href="/2016/10/21/ubuntu-install-tensorflow/"> ... </a>
+            <a class="read-more" href="/2016/10/20/ubuntu-install-tensorflow/"> ... </a>
         </div>
         <div class="post-date">2016.10.21</div>
     </div>
@@ -822,37 +838,19 @@ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/cpu/tensorf
     
     
     <div class="post">
-        <a class="post-title" href="/2016/10/18/android-dynamic-create-menu/">Android 动态修改菜单</a>
+        <a class="post-title" href="/2016/10/17/android-dynamic-create-menu/">Android 动态修改菜单</a>
         <div class="post-except">
             
                 在一个Android创建菜单menu时，需要重写Activity的onCreateOptionsMenu(Menu menu)方法，这个方法只在第一次创建的时候调用一次，所以如果之后想对menu进行动态的修改，那么就不要再对onCreateOptionsMenu做什么手脚了。
 动态修改菜单就要用到onPrepareOptionsMenu(Menu menu)方法了。onPrepareOptionsMenu与onCreateOptionsMenu不同的是，他在每次按下menu硬
             
-            <a class="read-more" href="/2016/10/18/android-dynamic-create-menu/"> ... </a>
+            <a class="read-more" href="/2016/10/17/android-dynamic-create-menu/"> ... </a>
         </div>
         <div class="post-date">2016.10.18</div>
     </div>
     
     
     
-    
-    
-    
-    
-    <div class="post">
-        <a class="post-title" href="/2016/10/17/ubuntu-ruby-install/">Ubuntu中安装Ruby的一些注意事项</a>
-        <div class="post-except">
-            
-                使用RVM安装Ruby安装RVM
-curl -L get.rvm.io | bash -s stable
-//若提示找不到公钥，执行下边语句
-gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-//然后，重新执行，安装完rvm之后，需配置终端，以便下次打开终端能直接只用rvm。更改终端配置方法：参见https://rvm.io/integration
-            
-            <a class="read-more" href="/2016/10/17/ubuntu-ruby-install/"> ... </a>
-        </div>
-        <div class="post-date">2016.10.17</div>
-    </div>
     
     
 </div>
@@ -863,7 +861,7 @@ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB8
 
                 <!--  -->
                 <div class="footer">
-    <span>Copyright © 2025 大罗说事</span>
+    <span>Copyright © 2026 大罗说事</span>
 </div>
 
 <!-- 

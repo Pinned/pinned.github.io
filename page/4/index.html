@@ -714,7 +714,25 @@ thead {
     
     
     <div class="post">
-        <a class="post-title" href="/2016/10/10/Shell-Sub-String/">Shell脚本8种字符串截取方法</a>
+        <a class="post-title" href="/2016/10/16/ubuntu-ruby-install/">Ubuntu中安装Ruby的一些注意事项</a>
+        <div class="post-except">
+            
+                使用RVM安装Ruby安装RVM
+curl -L get.rvm.io | bash -s stable
+//若提示找不到公钥，执行下边语句
+gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+//然后，重新执行，安装完rvm之后，需配置终端，以便下次打开终端能直接只用rvm。更改终端配置方法：参见https://rvm.io/integration
+            
+            <a class="read-more" href="/2016/10/16/ubuntu-ruby-install/"> ... </a>
+        </div>
+        <div class="post-date">2016.10.17</div>
+    </div>
+    
+    
+    
+    
+    <div class="post">
+        <a class="post-title" href="/2016/10/09/Shell-Sub-String/">Shell脚本8种字符串截取方法</a>
         <div class="post-except">
             
                 假设有变量： var=http://blog.knero.cn/test.html
@@ -728,7 +746,7 @@ echo $sub
 
 其中var是变量名，**#号是运算符，&#x2F;* 表示从左边开始删除第一个**&#x2F;号及左边的所有字符即删除http:&#x2F;**结果是 
             
-            <a class="read-more" href="/2016/10/10/Shell-Sub-String/"> ... </a>
+            <a class="read-more" href="/2016/10/09/Shell-Sub-String/"> ... </a>
         </div>
         <div class="post-date">2016.10.10</div>
     </div>
@@ -737,12 +755,12 @@ echo $sub
     
     
     <div class="post">
-        <a class="post-title" href="/2015/12/29/Android-RelativeLayout-Gravity/">Android RelativeLayout 之 Gravity 的使用</a>
+        <a class="post-title" href="/2015/12/28/Android-RelativeLayout-Gravity/">Android RelativeLayout 之 Gravity 的使用</a>
         <div class="post-except">
             
                 在xml中，ViewGroup用来控制view布局位置，我们可以使用android:gravity=&quot;center&quot;来实现。但是很少会在RelativeLayout中使用，今天碰到了一个项目中的布局使用了这个属性。但是在印象中这个属性在RelativeLayout是不生效的。但是，在项目中，这个属性生效了，并且引起了一个问题。去百度了一下，好多人在博客里面写的这个属性在RelativeLayout不生效，在这里，我在强调一下，RelativeLayout中
             
-            <a class="read-more" href="/2015/12/29/Android-RelativeLayout-Gravity/"> ... </a>
+            <a class="read-more" href="/2015/12/28/Android-RelativeLayout-Gravity/"> ... </a>
         </div>
         <div class="post-date">2015.12.29</div>
     </div>
@@ -751,7 +769,7 @@ echo $sub
     
     
     <div class="post">
-        <a class="post-title" href="/2015/12/22/gradle-download-error/">Android Studio Gradle Download Error</a>
+        <a class="post-title" href="/2015/12/21/gradle-download-error/">Android Studio Gradle Download Error</a>
         <div class="post-except">
             
                 自从使用Android Studio 开始，就一直存在一个问题，那就是Gradle下载不下来。不仅如此，JCtener 与 mavenCentral 也是被墙了。
@@ -759,7 +777,7 @@ echo $sub
 我们先来解决gradle 下载的问题
 用浏览器挂上vpn， 将你需要的gralde-version.zip文件下载下来，放到本地。打开你的项目，找到当前目录下 gradle -&gt; wrapper -&gt; gradle-wrapper.properties , 打开这个文件，将最后一行的地址修改为如下：d
             
-            <a class="read-more" href="/2015/12/22/gradle-download-error/"> ... </a>
+            <a class="read-more" href="/2015/12/21/gradle-download-error/"> ... </a>
         </div>
         <div class="post-date">2015.12.22</div>
     </div>
@@ -771,7 +789,7 @@ echo $sub
     
     
     <div class="post">
-        <a class="post-title" href="/2015/07/27/git-merge-two-project/">Git 合并两个Project</a>
+        <a class="post-title" href="/2015/07/26/git-merge-two-project/">Git 合并两个Project</a>
         <div class="post-except">
             
                 问题： 公司开始使用的是SVN进行项目管理的，现在有一个项目，有两个Project，其中一个是Application， 另一个是Library。现在要把SVN上面的项目迁移到Git服务器上去。但是Git服务器上面只有一个Proj，也就是说，现在需要将两个项目和在一起。想想，本来也应该把两个项目合在一起，不然，版本管理必然也会是一个大的问题。
@@ -781,7 +799,7 @@ echo $sub
 要保存提交日志
 首先要将SVN的项目迁移到GIT服务器上。我在本地
             
-            <a class="read-more" href="/2015/07/27/git-merge-two-project/"> ... </a>
+            <a class="read-more" href="/2015/07/26/git-merge-two-project/"> ... </a>
         </div>
         <div class="post-date">2015.07.27</div>
     </div>
@@ -790,7 +808,7 @@ echo $sub
     
     
     <div class="post">
-        <a class="post-title" href="/2015/06/29/android-add-view/">Android加载子View</a>
+        <a class="post-title" href="/2015/06/28/android-add-view/">Android加载子View</a>
         <div class="post-except">
             
                 Android的一个View界面都是通过ViewGroup 加上很多子View来实现的，即viewGroup.addView(view)。
@@ -802,7 +820,7 @@ public void addView(View child) &#123;
 public void addView(View child, int index) &#123;
     if (child == nu
             
-            <a class="read-more" href="/2015/06/29/android-add-view/"> ... </a>
+            <a class="read-more" href="/2015/06/28/android-add-view/"> ... </a>
         </div>
         <div class="post-date">2015.06.29</div>
     </div>
@@ -811,7 +829,7 @@ public void addView(View child, int index) &#123;
     
     
     <div class="post">
-        <a class="post-title" href="/2015/05/25/android-soft-keyboard/">【转】Android打开与关闭软键盘</a>
+        <a class="post-title" href="/2015/05/24/android-soft-keyboard/">【转】Android打开与关闭软键盘</a>
         <div class="post-except">
             
                 
@@ -825,7 +843,7 @@ imm.toggleSoftInput(0, InputMethodManager.HIDE_NOT_ALWAYS);
 
 InputMethodManager imm = (Inpu
             
-            <a class="read-more" href="/2015/05/25/android-soft-keyboard/"> ... </a>
+            <a class="read-more" href="/2015/05/24/android-soft-keyboard/"> ... </a>
         </div>
         <div class="post-date">2015.05.25</div>
     </div>
@@ -834,7 +852,7 @@ InputMethodManager imm = (Inpu
     
     
     <div class="post">
-        <a class="post-title" href="/2015/05/22/android-like-qq-input/">Android EditText软键盘显示隐藏以及“监听”</a>
+        <a class="post-title" href="/2015/05/21/android-like-qq-input/">Android EditText软键盘显示隐藏以及“监听”</a>
         <div class="post-except">
             
                 
@@ -856,30 +874,13 @@ InputMethodManager imm = (Inpu
  private boolean showKeyboard() &#123;
     InputMethodManager imm = (Inp
             
-            <a class="read-more" href="/2015/05/22/android-like-qq-input/"> ... </a>
+            <a class="read-more" href="/2015/05/21/android-like-qq-input/"> ... </a>
         </div>
         <div class="post-date">2015.05.22</div>
     </div>
     
     
     
-    
-    
-    
-    
-    <div class="post">
-        <a class="post-title" href="/2015/05/14/android-mipmap-folder/">Android mipmap文件夹</a>
-        <div class="post-except">
-            
-                用Android Studio 创建项目的时候，默认创建mipmap文件夹，而不是drawable
-查看了一下官方的解释，如下：
-drawable/
-For bitmap files (PNG, JPEG, or GIF), 9-Patch image files, and XML files that describe Drawable shapes or Drawable objects that contain multiple states (normal, pres
-            
-            <a class="read-more" href="/2015/05/14/android-mipmap-folder/"> ... </a>
-        </div>
-        <div class="post-date">2015.05.14</div>
-    </div>
     
     
 </div>
@@ -890,7 +891,7 @@ For bitmap files (PNG, JPEG, or GIF), 9-Patch image files, and XML files that de
 
                 <!--  -->
                 <div class="footer">
-    <span>Copyright © 2025 大罗说事</span>
+    <span>Copyright © 2026 大罗说事</span>
 </div>
 
 <!-- 
