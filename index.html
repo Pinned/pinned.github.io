@@ -714,15 +714,30 @@ thead {
     
     
     <div class="post">
-        <a class="post-title" href="/2026/12/27/agent-rsi/">Agent RSI</a>
+        <a class="post-title" href="/2026/12/04/ai-refactor-system-design/">屎山代码重构攻略</a>
+        <div class="post-except">
+            
+                作为一线研发，用 Codex、Claude Code 写新模块早就习以为常。但我相信大多数人和我一样，真要让 AI 动跑了五年的核心代码，心里还是直犯怵。搞清楚一套安全重构的工程方法，能帮我们把风险稳稳控在手里。下面，让我们一起来看看，老系统升级的路径。
+现在， 使用 Agent 写新功能、补单测简直行云流水，但一碰到跑了三五年甚至七八年的核心计费、交易框架，大家都对 Agent 超级不放心。我们怕的从来不是 AI 写不出来，而是怕老代码里埋着看不见的暗雷，上线五分钟核心业务
+            
+            <a class="read-more" href="/2026/12/04/ai-refactor-system-design/"> ... </a>
+        </div>
+        <div class="post-date">2026.12.05</div>
+    </div>
+    
+    
+    
+    
+    <div class="post">
+        <a class="post-title" href="/2026/11/27/agent-rsi/">Agent RSI</a>
         <div class="post-except">
             
                 在使用 AI Coding Agent 写代码的时候，经常会遇到一些简单的错误问题：同一个 API 调用报错，在这次经过一轮排查后修复，但是下次开个新会话时，在遇到类似的问题又会重新踩一遍。一开始以为是模型不够聪明，查了下才发现，原来是它没把教训记下来。相信不少同学也被这事折腾过。这种“缺乏长期经验沉淀”的痛点，直接催生了 AI 领域一个很实在的研究方向：递归自我改进（Recursive Self-Improvement, RSI）。
 一、先把概念讲清楚：改的不是脑子，是笔记
             
-            <a class="read-more" href="/2026/12/27/agent-rsi/"> ... </a>
+            <a class="read-more" href="/2026/11/27/agent-rsi/"> ... </a>
         </div>
-        <div class="post-date">2026.12.28</div>
+        <div class="post-date">2026.11.28</div>
     </div>
     
     
@@ -853,21 +868,6 @@ Java 代码源文件在编译后会转换成 Class 文件，格式定义是固�
             <a class="read-more" href="/2023/06/14/proguard-2/"> ... </a>
         </div>
         <div class="post-date">2023.06.15</div>
-    </div>
-    
-    
-    
-    
-    <div class="post">
-        <a class="post-title" href="/2023/06/07/Proguard-source-read1/">ProGuard 进阶系列（一）源码运行</a>
-        <div class="post-except">
-            
-                在前面的文章深入 Android 混淆实践：ProGuard 通关秘籍和深入 Android 混淆实践：多模块打包爬坑之旅中，已经讲到了如何在 Android 中使用 ProGuard，以及如何自定义实现混淆规则的生成。为了更深入地理解 ProGuard 的细节，本系列文章从我感兴趣的点出发，记录在阅读 ProGuard 源码过程中的思考与启发，希望对你也有所帮助。本文为此系列文章的开篇，将最基础的讲起，使用 ProGuard 源码去实现代码混淆。
-1. ProGuard 的
-            
-            <a class="read-more" href="/2023/06/07/Proguard-source-read1/"> ... </a>
-        </div>
-        <div class="post-date">2023.06.08</div>
     </div>
     
     

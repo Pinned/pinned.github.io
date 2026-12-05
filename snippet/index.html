@@ -735,14 +735,14 @@ thead {
 drawable.setBounds(0, 0, drawable.getMinimumWidth(), drawable.getMinimumHeight());  
 myTextview.setCompoundDrawables(drawable,null,null,null);
 </code></pre>
-<h1><span class="prefix"></span><span class="content">Android string.xml中的占位符</span><span class="suffix"></span></h1><pre><code class="xml">&lt;!-- .2f表示的是保留三位小数的浮点数  --&gt;
-&lt;string name=&quot;book&quot;&gt;书名 (字符串)%1$s,作者(字符串)%2$s,编号(整数)%3$d,价格(浮点型)：%4$.2f&lt;/string&gt;
-</code></pre>
 <h1><span class="prefix"></span><span class="content">SD Card的大小和容量</span><span class="suffix"></span></h1><pre><code class="java">StatFs stat = new StatFs(Environment.getExternalStorageDirectory().getPath());
 long sdAvailSize = (long)stat.getAvailableBlocks()
                * (long)stat.getBlockSize();
 long sdTotalSize =  (long)stat.getBlockCount()
                 * (long)stat.getBlockSize()
+</code></pre>
+<h1><span class="prefix"></span><span class="content">Android string.xml中的占位符</span><span class="suffix"></span></h1><pre><code class="xml">&lt;!-- .2f表示的是保留三位小数的浮点数  --&gt;
+&lt;string name=&quot;book&quot;&gt;书名 (字符串)%1$s,作者(字符串)%2$s,编号(整数)%3$d,价格(浮点型)：%4$.2f&lt;/string&gt;
 </code></pre>
 <h1><span class="prefix"></span><span class="content">在`values`中定义id</span><span class="suffix"></span></h1><p>在<code class="inline-code">values</code>文件夹中创建<code class="inline-code">ids.xml</code>文件， 文件目录为：<code class="inline-code">values/ids.xml</code></p>
 <p>我们有时候，会在代码中定义一个组件，如<code class="inline-code">TextView</code>,但是我们想给他设置一个Id，又不知道该设置一个<br>什么值比较好，就可以用上术方法来定义一个<code class="inline-code">id</code>, 具体代码如下:</p>
@@ -825,19 +825,6 @@ long sdTotalSize =  (long)stat.getBlockCount()
     public android.view.View onLoading();
 &#125;
 </code></pre>
-<h1><span class="prefix"></span><span class="content">java反射内部类</span><span class="suffix"></span></h1><ol>
-<li>在java中反射加载类的方法如下</li>
-</ol>
-<pre><code class="java">Class rClass = Class.forName(&quot;android.R&quot;);
-</code></pre>
-<ol start="2">
-<li>加载android.R.attr</li>
-</ol>
-<pre><code class="java">Class attrClass = Class.forName(&quot;android.R$attr&quot;);
-</code></pre>
-<blockquote>
-<p>内部类并不是像调用那样，使用<code class="inline-code">.</code>, 而是使用<code class="inline-code">$</code></p>
-</blockquote>
 <h1><span class="prefix"></span><span class="content">Android TextView 设置字体大小</span><span class="suffix"></span></h1><pre><code class="java">/**
  * Set the default text size to the given value, interpreted as &quot;scaled
  * pixel&quot; units.  This size is adjusted based on the current density and
@@ -888,6 +875,19 @@ private void setRawTextSize(float size) &#123;
 </code></pre>
 <p>以上代码是<code class="inline-code">Android TextView</code>设置字体的源码。可以看出来，使用<code class="inline-code">setTextSize(float size)</code>的时候，默认单位为<code class="inline-code">sp</code></p>
 <p>如果你自己从<code class="inline-code">xml</code>中读的时候，最好使用<code class="inline-code">setTextSize(int unit, float size)</code>这个方法。</p>
+<h1><span class="prefix"></span><span class="content">java反射内部类</span><span class="suffix"></span></h1><ol>
+<li>在java中反射加载类的方法如下</li>
+</ol>
+<pre><code class="java">Class rClass = Class.forName(&quot;android.R&quot;);
+</code></pre>
+<ol start="2">
+<li>加载android.R.attr</li>
+</ol>
+<pre><code class="java">Class attrClass = Class.forName(&quot;android.R$attr&quot;);
+</code></pre>
+<blockquote>
+<p>内部类并不是像调用那样，使用<code class="inline-code">.</code>, 而是使用<code class="inline-code">$</code></p>
+</blockquote>
 <h1><span class="prefix"></span><span class="content">Android显示密码</span><span class="suffix"></span></h1><pre><code class="java">
 //  方法1：
 if (mIsShowPsw) &#123;
